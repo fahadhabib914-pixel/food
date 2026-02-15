@@ -1,0 +1,742 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Edu Meeting Header</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <style>
+        /* Background Image Section */
+        .hero-section {
+            background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), 
+                        url('https://images.pexels.com/photos/3184328/pexels-photo-3184328.jpeg'); /* Apni image ka path yahan dalein */
+            background-size: cover;
+            background-position: center;
+            height: 100vh;
+            color: white;
+            display: flex;
+            align-items: center;
+        }
+
+        /* Navbar Styling */
+        .navbar {
+            background-color: rgba(0, 0, 0, 0.5) !important;
+            transition: 0.5s;
+        }
+
+        .navbar-brand {
+            font-weight: bold;
+            font-size: 1.5rem;
+            color: #fff !important;
+        }
+
+        .nav-link {
+            color: #fff !important;
+            text-transform: uppercase;
+            font-size: 0.9rem;
+            margin: 0 10px;
+        }
+
+        /* Media Queries for Responsiveness */
+        @media (max-width: 991px) {
+            .navbar {
+                background-color: #1f272b !important; /* Mobile par solid color */
+            }
+            .hero-section h1 {
+                font-size: 2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="#">EDU MEETING</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link active" href="#">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">Meetings</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">Apply Now</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">Courses</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">Contact Us</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <header class="hero-section">
+        <div class="container text-center text-lg-start">
+            <div class="row">
+                <div class="col-lg-8">
+                    <h6 class="text-uppercase mb-3">Hello Students</h6>
+                    <h1 class="display-3 fw-bold mb-4">WELCOME TO EDUCATION</h1>
+                    <p class="lead mb-5">This is an edu meeting HTML CSS template provided by TemplateMo website. This layout is built with Bootstrap v5.1.3.</p>
+                    <a href="#" class="btn btn-danger btn-lg rounded-pill px-4">JOIN US NOW!</a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        body { background-color: #1f272b; padding-top: 50px; }
+
+        /* Equal Height Utility */
+        .equal-card {
+            background-color: #fff;
+            border-radius: 20px;
+            height: 100%; /* Ye height ko barabar rakhega */
+            display: flex;
+            flex-direction: column;
+            overflow: hidden;
+            transition: transform 0.3s;
+        }
+
+        .equal-card:hover { transform: translateY(-5px); }
+
+        /* Sidebar Specific Styling */
+        .categories-card { padding: 30px; color: #1f272b; }
+        .categories-card ul { list-style: none; padding: 0; flex-grow: 1; }
+        .categories-card ul li { padding: 10px 0; border-bottom: 1px solid #eee; font-size: 14px; }
+
+        /* Meeting Card Specific Styling */
+        .thumb { position: relative; height: 200px; overflow: hidden; }
+        .thumb img { width: 100%; height: 100%; object-fit: cover; }
+        .price { position: absolute; left: 15px; top: 15px; background: #fff; padding: 4px 12px; border-radius: 5px; font-weight: bold; font-size: 13px; color: #000; }
+        
+        .down-content { padding: 20px; color: #1f272b; flex-grow: 1; }
+        .date { float: left; margin-right: 15px; text-align: center; color: #a12c2f; font-weight: bold; }
+        
+        .btn-red { background-color: #a12c2f; color: white !important; border-radius: 25px; margin-top: auto; }
+
+        /* Media Screen Adjustment */
+        @media (max-width: 991px) {
+            .mb-res { margin-bottom: 30px; }
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <div class="row d-flex align-items-stretch"> <div class="col-lg-4 mb-res">
+            <div class="equal-card categories-card">
+                <h4>Meeting Catgories</h4>
+                <ul>
+                    <li>Sed tempus enim leo</li>
+                    <li>Aenean molestie quis</li>
+                    <li>Cras et metus vestibulum</li>
+                    <li>Nam et condimentum</li>
+                    <li>Phasellus nec sapien</li>
+                </ul>
+                <a href="#" class="btn btn-red w-100">ALL UPCOMING MEETINGS</a>
+            </div>
+        </div>
+
+        <div class="col-lg-4 col-md-6 mb-res">
+            <div class="equal-card">
+                <div class="thumb">
+                    <div class="price"><span>$22.00</span></div>
+                    <img src="https://images.pexels.com/photos/1181244/pexels-photo-1181244.jpeg?auto=compress&cs=tinysrgb&w=400" alt="Meeting">
+                </div>
+                <div class="down-content">
+                    <div class="date">NOV<br>10</div>
+                    <h4>New Lecturers Meeting</h4>
+                    <p>Morbi in libero blandit lectus cursus ullamcorper.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-lg-4 col-md-6 mb-res">
+            <div class="equal-card">
+                <div class="thumb">
+                    <div class="price"><span>$36.00</span></div>
+                    <img src="https://images.pexels.com/photos/7092456/pexels-photo-7092456.jpeg?auto=compress&cs=tinysrgb&w=400" alt="Online Teaching">
+                </div>
+                <div class="down-content">
+                    <div class="date">NOV<br>24</div>
+                    <h4>Online Teaching Techniques</h4>
+                    <p>Morbi in libero blandit lectus cursus ullamcorper.</p>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        /* Poore section ke liye top aur bottom padding */
+        .main-wrapper { 
+            padding: 100px 0; 
+            background-color: #1f272b; 
+        }
+
+        /* Left side container ki internal padding */
+        .apply-container {
+            background: linear-gradient(rgba(31, 39, 43, 0.85), rgba(31, 39, 43, 0.85)), 
+                        url('https://images.pexels.com/photos/3184328/pexels-photo-3184328.jpeg');
+            background-size: cover;
+            padding: 60px; /* Zyada padding andar ki taraf */
+            border-radius: 25px;
+            height: 100%;
+        }
+
+        .apply-item { 
+            margin-bottom: 50px; /* Items ke darmiyan fasla */
+            padding-bottom: 30px;
+            border-bottom: 1px solid rgba(255,255,255,0.1); 
+        }
+        
+        .apply-item:last-child { 
+            border-bottom: none; 
+            margin-bottom: 0; 
+        }
+
+        /* Right side accordion ki internal padding */
+        .accordion-container {
+            background-color: #f7f7f7;
+            padding: 60px; /* White box ke andar zyada jagah */
+            border-radius: 25px;
+            height: 100%;
+        }
+
+        .accordion-button {
+            padding: 25px 0; /* Accordion titles ke darmiyan spacing */
+            font-size: 18px;
+        }
+
+        /* Media Screen Adjustment */
+        @media (max-width: 991px) {
+            .main-wrapper { padding: 60px 0; }
+            .apply-container, .accordion-container { 
+                padding: 40px 25px; 
+                margin-bottom: 30px; 
+            }
+        }
+    </style>
+</head>
+<body>
+
+<section class="main-wrapper">
+    <div class="container">
+        <div class="row align-items-stretch g-5"> <div class="col-lg-6">
+                <div class="apply-container shadow-lg">
+                    <div class="apply-item">
+                        <h3 class="text-white fw-bold">APPLY FOR BACHELOR DEGREE</h3>
+                        <p class="mt-4 mb-4 text-white-50">You are allowed to use this edu meeting CSS template for your school or university. You can feel free to modify or edit this layout.</p>
+                        <button class="btn btn-danger rounded-pill px-4 py-2">JOIN US NOW!</button>
+                    </div>
+                    <div class="apply-item">
+                        <h3 class="text-white fw-bold">APPLY FOR BACHELOR DEGREE</h3>
+                        <p class="mt-4 mb-4 text-white-50">You are not allowed to redistribute the template ZIP file. Please contact us for more information.</p>
+                        <button class="btn btn-warning text-white rounded-pill px-4 py-2">JOIN US NOW!</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-6">
+                <div class="accordion-container shadow-lg">
+                    <h2 class="fw-bold mb-5" style="color: #1f272b;">About Edu Meeting</h2>
+                    <div class="accordion accordion-flush" id="eduAccordion">
+                        <div class="accordion-item bg-transparent">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#c1">
+                                    HTML CSS Bootstrap Layout
+                                </button>
+                            </h2>
+                            <div id="c1" class="accordion-collapse collapse show">
+                                <div class="accordion-body text-muted">
+                                    Etiam posuere metus orci, vel consectetur elit imperdiet eu. Cras et metus vestibulum, nam et condimentum.
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item bg-transparent">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#c2">
+                                    Please tell your friends
+                                </button>
+                            </h2>
+                            <div id="c2" class="accordion-collapse collapse">
+                                <div class="accordion-body text-muted">
+                                    Ut vehicula mauris est, sed sodales justo sodales pol. Mauris varius, leo a fringerilla.
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    
+    <style>
+        body { background-color: #1f272b; color: white; padding: 60px 0; }
+
+        .section-heading h2 {
+            font-size: 22px;
+            font-weight: 700;
+            text-transform: uppercase;
+            margin-bottom: 40px;
+            border-bottom: 1px solid rgba(250,250,250,0.1);
+            padding-bottom: 20px;
+        }
+
+        /* Carousel Card Styling */
+        .item {
+            background: #fff;
+            border-radius: 20px;
+            overflow: hidden;
+            margin: 10px;
+            color: #1f272b;
+            height: 100%;
+        }
+
+        .item img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+        }
+
+        .down-content {
+            padding: 30px;
+            text-align: center;
+        }
+
+        .down-content h4 {
+            font-size: 18px;
+            font-weight: 700;
+            margin-bottom: 20px;
+            min-height: 50px;
+        }
+
+        .info {
+            display: flex;
+            justify-content: space-between;
+            border-top: 1px solid #eee;
+            padding-top: 20px;
+            align-items: center;
+        }
+
+        .stars i { color: #f5a425; font-size: 12px; }
+        .price { color: #a12c2f; font-weight: 700; }
+
+        /* Custom Carousel Controls */
+        .carousel-control-prev, .carousel-control-next {
+            width: 45px;
+            height: 45px;
+            background-color: rgba(250,250,250,0.3);
+            border-radius: 50%;
+            top: 50%;
+            transform: translateY(-50%);
+        }
+
+        /* Media Screen Responsiveness */
+        @media (min-width: 992px) {
+            .carousel-inner .carousel-item-next,
+            .carousel-inner .carousel-item-prev,
+            .carousel-inner .carousel-item.active { display: flex; }
+            .carousel-inner .carousel-item { margin-right: 0; flex-wrap: nowrap; }
+            .carousel-item > div { width: 25%; } /* Desktop: 4 Cards */
+        }
+
+        @media (max-width: 991px) and (min-width: 768px) {
+            .carousel-item > div { width: 50%; } /* Tablet: 2 Cards */
+            .carousel-inner .carousel-item.active { display: flex; }
+        }
+
+        @media (max-width: 767px) {
+            .carousel-item > div { width: 100%; } /* Mobile: 1 Card */
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <div class="section-heading">
+        <h2>Our Popular Courses</h2>
+    </div>
+
+    <div id="courseCarousel" class="carousel slide" data-bs-ride="carousel">
+        <div class="carousel-inner">
+            
+            <div class="carousel-item active">
+                <div class="p-2">
+                    <div class="item">
+                        <img src="https://images.pexels.com/photos/1181675/pexels-photo-1181675.jpeg?auto=compress&cs=tinysrgb&w=400" alt="">
+                        <div class="down-content">
+                            <h4>Web Design Templates at your tips</h4>
+                            <div class="info">
+                                <div class="stars"><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i></div>
+                                <div class="price">$340</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="p-2 d-none d-md-block">
+                    <div class="item">
+                        <img src="https://images.pexels.com/photos/3183150/pexels-photo-3183150.jpeg?auto=compress&cs=tinysrgb&w=400" alt="">
+                        <div class="down-content">
+                            <h4>Please visit our website again</h4>
+                            <div class="info">
+                                <div class="stars"><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i></div>
+                                <div class="price">$360</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="p-2 d-none d-lg-block">
+                    <div class="item">
+                        <img src="https://images.pexels.com/photos/7092456/pexels-photo-7092456.jpeg?auto=compress&cs=tinysrgb&w=400" alt="">
+                        <div class="down-content">
+                            <h4>Responsive HTML Templates for you</h4>
+                            <div class="info">
+                                <div class="stars"><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i></div>
+                                <div class="price">$400</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="p-2 d-none d-lg-block">
+                    <div class="item">
+                        <img src="https://images.pexels.com/photos/159866/books-book-pages-read-literature-159866.jpeg?auto=compress&cs=tinysrgb&w=400" alt="">
+                        <div class="down-content">
+                            <h4>Download Free CSS Layouts for business</h4>
+                            <div class="info">
+                                <div class="stars"><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i></div>
+                                <div class="price">$430</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="carousel-item">
+                 <div class="p-2 text-center w-100">
+                    <h3 class="py-5">More Courses Coming Soon...</h3>
+                 </div>
+            </div>
+
+        </div>
+
+        <button class="carousel-control-prev" type="button" data-bs-target="#courseCarousel" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon"></span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#courseCarousel" data-bs-slide="next">
+            <span class="carousel-control-next-icon"></span>
+        </button>
+    </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        /* Section Background */
+        .facts-section {
+            background: linear-gradient(rgba(31, 39, 43, 0.9), rgba(31, 39, 43, 0.9)), 
+                        url('https://images.pexels.com/photos/267885/pexels-photo-267885.jpeg');
+            background-size: cover;
+            background-position: center;
+            padding: 100px 0;
+            color: white;
+        }
+
+        .facts-section h2 {
+            font-size: 32px;
+            font-weight: 700;
+            margin-bottom: 50px;
+            text-transform: capitalize;
+        }
+
+        /* Stats Cards Styling */
+        .fact-item {
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 20px;
+            padding: 30px;
+            text-align: center;
+            margin-bottom: 30px;
+            transition: 0.3s;
+            height: calc(100% - 30px);
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        .fact-item:hover {
+            background: rgba(255, 255, 255, 0.15);
+        }
+
+        .fact-item h1 {
+            color: #f5a425; /* Orange/Yellow color for numbers */
+            font-weight: 800;
+            font-size: 36px;
+            margin-bottom: 5px;
+        }
+
+        .fact-item p {
+            font-size: 16px;
+            font-weight: 500;
+            margin: 0;
+        }
+
+        /* Right Side Video/Image Placeholder */
+        .video-thumb {
+            position: relative;
+            border-radius: 20px;
+            overflow: hidden;
+            height: 100%;
+            min-height: 350px;
+        }
+
+        .video-thumb img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        /* Play Button Overlay */
+        .play-button {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            width: 70px;
+            height: 70px;
+            background: rgba(255, 255, 255, 0.8);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            color: #a12c2f;
+            font-size: 24px;
+            transition: 0.3s;
+        }
+
+        .play-button:hover {
+            background: #fff;
+            transform: translate(-50%, -50%) scale(1.1);
+        }
+
+        /* --- Media Queries --- */
+        @media (max-width: 991px) {
+            .facts-section { padding: 60px 0; }
+            .facts-section h2 { text-align: center; font-size: 26px; }
+            .video-thumb { margin-top: 40px; min-height: 300px; }
+        }
+
+        @media (max-width: 575px) {
+            .fact-item h1 { font-size: 28px; }
+            .fact-item p { font-size: 14px; }
+        }
+    </style>
+</head>
+<body>
+
+<section class="facts-section">
+    <div class="container">
+        <div class="row align-items-center">
+            
+            <div class="col-lg-6">
+                <h2>A Few Facts About Our University</h2>
+                <div class="row">
+                    <div class="col-sm-6">
+                        <div class="fact-item">
+                            <h1>94%</h1>
+                            <p>Successed Students</p>
+                        </div>
+                    </div>
+                    <div class="col-sm-6">
+                        <div class="fact-item">
+                            <h1>2345</h1>
+                            <p>New Students</p>
+                        </div>
+                    </div>
+                    <div class="col-sm-6">
+                        <div class="fact-item">
+                            <h1>126</h1>
+                            <p>Current Teachers</p>
+                        </div>
+                    </div>
+                    <div class="col-sm-6">
+                        <div class="fact-item">
+                            <h1>32</h1>
+                            <p>Awards</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-6">
+                <div class="video-thumb shadow-lg">
+                    <img src="https://images.pexels.com/photos/3184311/pexels-photo-3184311.jpeg" alt="University Video">
+                    <div class="play-button">
+                        <span>&#9658;</span>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        body { background-color: #1f272b; padding: 80px 0; font-family: 'Poppins', sans-serif; }
+
+        /* Background Overlay Section */
+        .contact-section {
+            background: linear-gradient(rgba(31, 39, 43, 0.9), rgba(31, 39, 43, 0.9)), 
+                        url('https://images.pexels.com/photos/3184291/pexels-photo-3184291.jpeg');
+            background-size: cover;
+            background-position: center;
+            padding: 80px 0;
+            border-radius: 30px;
+        }
+
+        /* Form Container Styling */
+        .contact-form-container {
+            background-color: #f7f7f7;
+            padding: 50px;
+            border-radius: 25px;
+            height: 100%;
+        }
+
+        .contact-form-container h2 {
+            font-size: 24px;
+            font-weight: 700;
+            margin-bottom: 40px;
+            color: #1f272b;
+            text-transform: uppercase;
+        }
+
+        /* Input Styling */
+        .form-control {
+            background-color: rgba(31, 39, 43, 0.05);
+            border: none;
+            border-radius: 20px;
+            padding: 12px 20px;
+            margin-bottom: 25px;
+            font-size: 14px;
+        }
+
+        .form-control:focus {
+            box-shadow: none;
+            background-color: rgba(31, 39, 43, 0.1);
+        }
+
+        .btn-send {
+            background-color: #a12c2f;
+            color: white;
+            border: none;
+            padding: 12px 30px;
+            border-radius: 25px;
+            font-weight: 600;
+            text-transform: uppercase;
+            margin-top: 10px;
+        }
+
+        /* Right Side Info Sidebar */
+        .contact-info-card {
+            background-color: #a12c2f;
+            padding: 40px;
+            border-radius: 25px;
+            color: white;
+            height: 100%;
+        }
+
+        .info-item { margin-bottom: 30px; }
+        .info-item h6 { font-weight: 700; margin-bottom: 5px; text-transform: uppercase; }
+        .info-item p { font-size: 15px; opacity: 0.9; margin: 0; }
+
+        /* Media Queries */
+        @media (max-width: 991px) {
+            .contact-form-container { margin-bottom: 30px; padding: 30px; }
+            .contact-info-card { padding: 30px; }
+            .contact-section { border-radius: 0; }
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <div class="contact-section shadow-lg">
+        <div class="container">
+            <div class="row g-4 align-items-stretch">
+                
+                <div class="col-lg-8">
+                    <div class="contact-form-container">
+                        <h2>Let's Get In Touch</h2>
+                        <form action="#">
+                            <div class="row">
+                                <div class="col-md-4">
+                                    <input type="text" class="form-control" placeholder="YOUR NAME...*" required>
+                                </div>
+                                <div class="col-md-4">
+                                    <input type="email" class="form-control" placeholder="YOUR EMAIL..." required>
+                                </div>
+                                <div class="col-md-4">
+                                    <input type="text" class="form-control" placeholder="SUBJECT...*" required>
+                                </div>
+                                <div class="col-12">
+                                    <textarea class="form-control" rows="5" placeholder="YOUR MESSAGE..."></textarea>
+                                </div>
+                                <div class="col-12">
+                                    <button type="submit" class="btn-send">Send Message Now</button>
+                                </div>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+
+                <div class="col-lg-4">
+                    <div class="contact-info-card">
+                        <div class="info-item">
+                            <h6>Phone Number</h6>
+                            <p>010-020-0340</p>
+                        </div>
+                        <div class="info-item">
+                            <h6>Email Address</h6>
+                            <p>info@meeting.edu</p>
+                        </div>
+                        <div class="info-item">
+                            <h6>Street Address</h6>
+                            <p>Rio de Janeiro - RJ, 22795-008, Brazil</p>
+                        </div>
+                        <div class="info-item">
+                            <h6>Website URL</h6>
+                            <p>www.meeting.edu</p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+
+    
+</body>
+</html>
